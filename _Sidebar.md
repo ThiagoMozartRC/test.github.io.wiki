@@ -10,4 +10,4 @@
 
 ## EC2
 
-[Elastic IP](Elastic IP)
+[Elastic IP](Elastic-IP)
