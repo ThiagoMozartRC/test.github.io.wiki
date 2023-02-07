@@ -6,4 +6,4 @@
 
 # AWS
 
-[Página EC2]
+[Página EC2](EC2)
