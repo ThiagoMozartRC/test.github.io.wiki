@@ -1,1 +1,0 @@
-EC2 é Elastic Compute Cloud
