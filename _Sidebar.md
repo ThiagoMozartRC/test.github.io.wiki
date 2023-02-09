@@ -9,3 +9,4 @@
 ## ElasticGroup
 
 [AWS](AWS)
+[Azure](Azure)
