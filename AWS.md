@@ -8,3 +8,5 @@
 
 
 # [Connect Your Cloud Provider Account](https://docs.spot.io/elastigroup/?id=connect-your-cloud-provider-account)
+
+If you have not yet connected Spot with your Cloud provider account, go ahead and connect your account now: [AWS](https://docs.spot.io/connect-your-cloud-provider/aws-account), [Azure](https://docs.spot.io/connect-your-cloud-provider/azure-account), [GCP](https://docs.spot.io/connect-your-cloud-provider/gcp-project). Once you have connected your account, you can get started with an Elastigroup or an Ocean cluster.
